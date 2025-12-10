@@ -1,0 +1,6 @@
+id,first_name,last_name,email,phone,country_code,shippingAddress_id,createdAt,createdBy,modifiedAt,modifiedBy
+29469061-1f5b-4b4d-a8b1-7fc4ed7920ee,first_name-29469061,last_name-29469061,email-29469061,phone-29469061,192,16350527-6c00-4d67-88e0-c0f52a81d92a,2015-10-12T00:00:00.000Z,createdBy.hjmh1@example.org,2011-06-03T00:00:00.000Z,modifiedBy.hjmh1@example.com
+88795262-d649-42e3-b47a-7764982edefe,first_name-8879526,last_name-8879526,email-8879526,phone-8879526,692,16350527-6c00-4d67-88e0-c0f52a81d92a,2014-09-29T00:00:00.000Z,createdBy.5abhi@example.net,2019-01-30T00:00:00.000Z,modifiedBy.5abhi@example.org
+8879527e-37ff-4bcc-af38-e099c163e6a6,first_name-8879527,last_name-8879527,email-8879527,phone-8879527,692,16350527-6c00-4d67-88e0-c0f52a81d92a,2004-09-25T00:00:00.000Z,createdBy.5abhj@example.org,2020-09-14T00:00:00.000Z,modifiedBy.5abhj@example.com
+88795288-f4dd-47b3-a66e-3bceb0c6980b,first_name-8879528,last_name-8879528,email-8879528,phone-8879528,692,16350527-6c00-4d67-88e0-c0f52a81d92a,2007-09-28T00:00:00.000Z,createdBy.5abhk@example.org,2006-12-11T00:00:00.000Z,modifiedBy.5abhk@example.net
+88795298-a890-49c5-94cf-4f7a6d434c72,first_name-8879529,last_name-8879529,email-8879529,phone-8879529,692,16350527-6c00-4d67-88e0-c0f52a81d92a,2018-12-25T00:00:00.000Z,createdBy.5abhl@example.com,2011-08-14T00:00:00.000Z,modifiedBy.5abhl@example.org
